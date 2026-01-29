@@ -1,0 +1,18 @@
+model_name: speechbrain_conformer_streaming_asr
+
+runtime:
+  transport:
+    kind: websocket
+
+docker_image: codeninja04/speechbrain_conformer_streaming_asr:latest
+
+docker_server:
+  start_command: uvicorn main:app --host 0.0.0.0 --port 8000 --workers 5
+  server_port: 8000
+  readiness_endpoint: /
+  liveness_endpoint: /
+  predict_endpoint: /ws/listen
+
+resources:
+  accelerator: L4
+  use_gpu: true

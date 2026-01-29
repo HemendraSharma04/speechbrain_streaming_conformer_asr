@@ -1,0 +1,12 @@
+numpy<2.0.0
+torch==2.2.0
+torchaudio==2.2.0
+transformers
+sentencepiece
+speechbrain==1.0.3
+soundfile
+fastapi
+tqdm
+uvicorn[standard]
+requests
+websockets
