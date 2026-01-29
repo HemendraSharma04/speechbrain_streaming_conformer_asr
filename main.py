@@ -43,8 +43,8 @@ def load_model():
     try:
         logging.info("Loading Streaming ASR model...")
         ASR_MODEL = StreamingASR.from_hparams(
-    source=".",
-    savedir="."
+            source="speechbrain/asr-streaming-conformer-librispeech",
+            savedir="pretrained_models/asr-streaming-conformer-librispeech"
 )
         logging.info("Streaming ASR model loaded successfully.")
     except FileNotFoundError:
